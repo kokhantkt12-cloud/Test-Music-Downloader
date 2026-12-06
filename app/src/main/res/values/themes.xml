@@ -1,0 +1,7 @@
+<resources>
+    <style name="Theme.MediaDownloader" parent="Theme.Material3.Dark.NoActionBar">
+        <item name="colorPrimary">#38BDF8</item>
+        <item name="colorSecondary">#818CF8</item>
+        <item name="android:statusBarColor">#0F172A</item>
+    </style>
+</resources>
